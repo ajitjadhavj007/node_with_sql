@@ -1,0 +1,27 @@
+<html>
+    <style>
+        tr,td,th{
+         border: 1px solid black;   
+        }
+    </style>
+    <body>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Email</th>
+                <th>Username</th>
+            </tr>
+            <% for(user of users) { %>
+    <tr>
+        <td><%= user.id %></td>
+         <td><%= user.email %></td>
+          <td><%= user.username %></td>
+          <td><form method="GET" action="/user/<%=user.id%>/edit">
+    <button>edit</button>
+</form></td>
+    </tr>
+<% } %>
+
+        </table>
+    </body>
+</html>

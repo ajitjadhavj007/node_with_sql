@@ -1,0 +1,11 @@
+<html>
+    <body>
+        <h1> this is edit page<%= user.email %> </h1>
+        <form method="post" action="/user/<%= user.id %>?_method=PATCH">
+            <textarea name="username"><%= user.username %></textarea>
+            <input type="password" name="PASSWORD" />
+
+            <button>submit</button>
+        </form>
+    </body>
+</html>
